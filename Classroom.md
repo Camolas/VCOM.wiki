@@ -1,19 +1,18 @@
-#VCOM
+# VCOM
 
-##Feature Detection 
+## Feature Detection 
   -Edges
   -Corners
   -Lines
   -Feature detectors
-##Segmentation (...?)
+## Segmentation (...?)
 Isollated level
 
 Coanned name of guy that propose that (house)
 aplication of sad filter
 
 most of this region , not one pixel white
-____________mto intensa rapariga..., interessante ao mesmo tempo!
-eu dou-te aquilo que tu precisas!_________________
+
 
 Mathematical of the things
 87- edges points is connect which other, probablyh I have 2 strict lines there. Imediate lines there!
